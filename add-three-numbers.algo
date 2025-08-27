@@ -1,0 +1,11 @@
+ALGORITHM AddThreeNumbers
+VAR:
+  a, b, c : INTEGER;
+  sum: INTEGER := 0;
+BEGIN
+ Read (a);
+ Read (b);
+ Read (c);
+ sum := a + b + c;
+ write(sum)
+END

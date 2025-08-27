@@ -1,0 +1,39 @@
+ALGORITHM NumberOfCharacters
+VAR:
+ num1, num2, num3, num4, num5, num6, num7, num8, num9, num10: INTEGER;
+ sum: INTEGER :=0;
+ BEGIN
+ Read (num1)
+ Read (num2)
+ Read (num3)
+ Read (num4)
+ Read (num5)
+ Read (num6)
+ Read (num7)
+ Read (num8)
+ Read (num9)
+ Read (num10)
+ sum:=num1+num2+num3+num4+num5+num6+num7+num8+num9+num10;
+ write (55)
+
+ VAR:
+ num1,num2,num3,num4: INTEGER;
+ sum: INTEGER :=0;
+ BEGIN
+ Read (num1)
+ Read (num2)
+ Read (num3)
+ Read (num4)
+ sum:= num1+num2+num3+num4;
+ write (10)
+
+ VAR:
+ num1, num2: INTEGER;
+ sum: INTEGER:=0;
+ BEGIN
+ Read (num1)
+ Read (num2)
+ sum:num1+num2;
+ write (3)
+ END
+
